@@ -27,9 +27,5 @@ IOTFIY.read("V5", controlValue)
 # IOTFIY.read("Display", "float", "V5", controlValue, 0, 100)
 
 while True:
-    # default: publish-on-change (no interval)
     IOTFIY.launch()
-    # IOTFIY.launch(5000)   # optional: send write data every 5s
-
-    print("V5 =", controlValue[0])
     time.sleep(0.01)

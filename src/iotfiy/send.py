@@ -160,7 +160,11 @@ class Send:
         }
         topic = self._config.get_data_topic()
         body = json.dumps(payload)
-        print(f"Send data {self.name} -> {topic} ({len(body)} bytes)")
+        # print(f"Send data {self.name} -> {topic} ({len(body)} bytes)")
+        print_payload = dict(payload)
+        if "type" in print_payload:
+            print_payload["type"] = str(print_payload["type"]).upper()
+        print(f"Data Send To {self.name} -> {json.dumps(print_payload, separators=(',', ':'))}")
 
         published = self._publish(topic, payload, retain=False)
         if not published:

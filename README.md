@@ -21,9 +21,8 @@ You need a Raspberry Pi 3, 4 or 5 with internet, and a Device ID.
 **Where to get your Device ID:** open the IOTFIY gateway dashboard at [gateway.iotfiysolutions.com](https://gateway.iotfiysolutions.com), sign in and create a device. The dashboard gives you its Device ID.
 
 1. `pip install iotfiy`
-2. Install the one package it needs, `paho-mqtt`: `pip install paho-mqtt`
-3. Save the script below as `main.py` and fill in your three values.
-4. Run `python3 main.py`. Stop it with Ctrl+C.
+2. Save the script below as `main.py` and fill in your three values.
+3. Run `python3 main.py`. Stop it with Ctrl+C.
 
 ```python
 import time
@@ -60,7 +59,7 @@ IOTFIY.write("pin6", sensorValue)           # before the loop
 sensorValue[0] = 25.5                       # change it like this
 ```
 
-Always define your variable as a one-element list. It replaces Arduino's `&`: the library keeps the list, so it always sees the latest value. Change the value with `[0]`.
+Always define your variable as a one-element list.So it always sees the latest value. Change the value with `[0]`.
 
 ```python
 sensorValue[0] = 25.5    # correct
@@ -288,3 +287,7 @@ else:
 | `ERROR: No matching control or pin found` | Command's name or pin must match your `read()` |
 | `JSON parse failed` | The command is not valid JSON |
 | `Send data published: FAILED` | Connection to the server |
+
+## Arduino library
+
+The same IOTFIY library is also available for **Arduino (ESP32 / ESP8266)**.

@@ -4,8 +4,9 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "iotfiy"
-version = "1.0.2"
+version = "1.0.3"
 description = "IOTFIY MQTT gateway client for Raspberry Pi 3/4/5"
+readme = "README.md"
 requires-python = ">=3.9"
 authors = [{ name = "Iotfiy Solutions", email = "iotfiy.solution@gmail.com" }]
 keywords = ["iot", "mqtt", "raspberry-pi", "iotfiy"]
